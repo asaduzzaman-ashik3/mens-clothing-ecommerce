@@ -1,0 +1,24 @@
+[
+  {
+    "id": "banner-lg-1",
+    "title": "The Modern Gentleman — Elevate Your Style",
+    "subtitle": "Spring / Summer Men's Apparel",
+    "description": "Uncompromising quality, drop-shoulder heavy cotton tees, crisp Oxford shirts & tailored trousers.",
+    "ctaText": "Shop Collection",
+    "ctaLink": "/products",
+    "image": "/images/banners/banner-lg1.png?v=2",
+    "isActive": true,
+    "order": 1
+  },
+  {
+    "id": "banner-lg-2",
+    "title": "Tailored Blazers & Outerwear — Bespoke Precision",
+    "subtitle": "Italian Super 120s Wool & Leather Jackets",
+    "description": "Discover sharp double-breasted blazers, genuine lambskin biker jackets & selvedge denim.",
+    "ctaText": "Explore Blazers & Jackets",
+    "ctaLink": "/products?category=blazers",
+    "image": "/images/banners/banner-lg2.png?v=2",
+    "isActive": true,
+    "order": 2
+  }
+]

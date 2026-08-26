@@ -1,0 +1,596 @@
+[
+  {
+    "id": "prod-1",
+    "slug": "heavyweight-oversized-cotton-tee",
+    "name": "Heavyweight Oversized Cotton Tee",
+    "shortDescription": "260 GSM combed compact cotton oversized t-shirt with drop shoulders and reinforced collar.",
+    "description": "Engineered for superior drape and lasting durability, our Heavyweight Oversized Cotton Tee is crafted from 100% premium 260 GSM combed cotton. Featuring a relaxed drop-shoulder silhouette, pre-shrunk finish, and dense ribbed collar that retains shape wash after wash.",
+    "category": "T-Shirts",
+    "categorySlug": "t-shirts",
+    "images": [
+      { "id": "img-1-1", "url": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=95&auto=format&fit=crop", "alt": "Heavyweight Oversized Tee - Onyx Black", "isPrimary": true },
+      { "id": "img-1-2", "url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=1200&q=95&auto=format&fit=crop", "alt": "Heavyweight Tee Detail", "isPrimary": false }
+    ],
+    "price": 1490,
+    "discountPrice": 1190,
+    "discountPercentage": 20,
+    "rating": 4.9,
+    "reviewCount": 328,
+    "inStock": true,
+    "stockCount": 150,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["t-shirt", "oversized", "cotton", "streetwear", "heavyweight"],
+    "variants": [
+      { "id": "v-1-s", "name": "Size", "value": "S", "type": "size", "inStock": true },
+      { "id": "v-1-m", "name": "Size", "value": "M", "type": "size", "inStock": true },
+      { "id": "v-1-l", "name": "Size", "value": "L", "type": "size", "inStock": true },
+      { "id": "v-1-xl", "name": "Size", "value": "XL", "type": "size", "inStock": true },
+      { "id": "v-1-xxl", "name": "Size", "value": "XXL", "type": "size", "inStock": true },
+      { "id": "v-1-c1", "name": "Color", "value": "Onyx Black", "type": "color", "inStock": true },
+      { "id": "v-1-c2", "name": "Color", "value": "Slate Grey", "type": "color", "inStock": true },
+      { "id": "v-1-c3", "name": "Color", "value": "Warm Off-White", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Fabric Weight", "value": "260 GSM Heavyweight Cotton" },
+      { "label": "Fit Type", "value": "Onyx Oversized Cut" },
+      { "label": "Material", "value": "100% Combed Compact Cotton" },
+      { "label": "Care", "value": "Machine wash cold inside out, tumble dry low" }
+    ],
+    "reviews": [
+      { "id": "r-1-1", "author": "Zayan Ahmed", "rating": 5, "comment": "Unbelievable weight and drape. Perfect oversized silhouette without feeling boxy.", "date": "2026-08-10", "verified": true },
+      { "id": "r-1-2", "author": "Tanvir Rahman", "rating": 5, "comment": "Collar doesn't stretch after washing. Best t-shirt in my wardrobe hands down.", "date": "2026-08-04", "verified": true }
+    ],
+    "relatedProducts": ["prod-2", "prod-3"],
+    "createdAt": "2026-06-01T00:00:00Z"
+  },
+  {
+    "id": "prod-2",
+    "slug": "minimalist-pima-crewneck-tee",
+    "name": "Minimalist Supima Crewneck Tee",
+    "shortDescription": "Ultra-soft 100% Supima cotton tailored crewneck with silky smooth feel.",
+    "description": "Sophisticated simplicity. Crafted from extra-long staple Supima cotton, this crewneck t-shirt offers exceptional softness, vivid color retention, and a modern tailored fit perfect for layering under blazers or jacket solos.",
+    "category": "T-Shirts",
+    "categorySlug": "t-shirts",
+    "images": [
+      { "id": "img-2-1", "url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=1200&q=95&auto=format&fit=crop", "alt": "Supima Crewneck Tee", "isPrimary": true },
+      { "id": "img-2-2", "url": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=95&auto=format&fit=crop", "alt": "Supima Crewneck Back View", "isPrimary": false }
+    ],
+    "price": 1250,
+    "discountPrice": 990,
+    "discountPercentage": 20,
+    "rating": 4.8,
+    "reviewCount": 184,
+    "inStock": true,
+    "stockCount": 95,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["t-shirt", "supima", "minimalist", "essentials"],
+    "variants": [
+      { "id": "v-2-s", "name": "Size", "value": "S", "type": "size", "inStock": true },
+      { "id": "v-2-m", "name": "Size", "value": "M", "type": "size", "inStock": true },
+      { "id": "v-2-l", "name": "Size", "value": "L", "type": "size", "inStock": true },
+      { "id": "v-2-xl", "name": "Size", "value": "XL", "type": "size", "inStock": true },
+      { "id": "v-2-c1", "name": "Color", "value": "Midnight Navy", "type": "color", "inStock": true },
+      { "id": "v-2-c2", "name": "Color", "value": "Pure Black", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "100% American Supima Cotton" },
+      { "label": "Fit", "value": "Tailored Modern Fit" },
+      { "label": "Origin", "value": "Crafted in Bangladesh" }
+    ],
+    "reviews": [
+      { "id": "r-2-1", "author": "Saif Hossain", "rating": 5, "comment": "So soft! Works amazingly under my casual blazers.", "date": "2026-07-28", "verified": true }
+    ],
+    "relatedProducts": ["prod-1", "prod-5"],
+    "createdAt": "2026-06-15T00:00:00Z"
+  },
+  {
+    "id": "prod-3",
+    "slug": "oxford-cotton-button-down-shirt",
+    "name": "Royal Oxford Cotton Button-Down Shirt",
+    "shortDescription": "Classic heavy basketweave Oxford fabric with button-down collar and chest pocket.",
+    "description": "The quintessential gentleman's staple. Made from authentic 100% cotton Oxford weave, featuring a button-down collar, back box pleat, curved hemline, and durable resin buttons. Pre-washed for a comfortable lived-in feel that dresses up or down effortlessly.",
+    "category": "Shirts",
+    "categorySlug": "shirts",
+    "images": [
+      { "id": "img-3-1", "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=1200&q=95&auto=format&fit=crop", "alt": "Royal Oxford Shirt - Sky Blue", "isPrimary": true },
+      { "id": "img-3-2", "url": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=1200&q=95&auto=format&fit=crop", "alt": "Oxford Shirt Detail", "isPrimary": false }
+    ],
+    "price": 2490,
+    "discountPrice": 1990,
+    "discountPercentage": 20,
+    "rating": 4.9,
+    "reviewCount": 412,
+    "inStock": true,
+    "stockCount": 110,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["shirt", "oxford", "button-down", "formal", "casual"],
+    "variants": [
+      { "id": "v-3-s", "name": "Size", "value": "S", "type": "size", "inStock": true },
+      { "id": "v-3-m", "name": "Size", "value": "M", "type": "size", "inStock": true },
+      { "id": "v-3-l", "name": "Size", "value": "L", "type": "size", "inStock": true },
+      { "id": "v-3-xl", "name": "Size", "value": "XL", "type": "size", "inStock": true },
+      { "id": "v-3-xxl", "name": "Size", "value": "XXL", "type": "size", "inStock": true },
+      { "id": "v-3-c1", "name": "Color", "value": "Sky Blue", "type": "color", "inStock": true },
+      { "id": "v-3-c2", "name": "Color", "value": "Crisp White", "type": "color", "inStock": true },
+      { "id": "v-3-c3", "name": "Color", "value": "Charcoal Striped", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Fabric", "value": "100% Basketweave Oxford Cotton" },
+      { "label": "Collar", "value": "Button-Down Collar" },
+      { "label": "Fit", "value": "Regular Slim Fit" }
+    ],
+    "reviews": [
+      { "id": "r-3-1", "author": "Arman Khan", "rating": 5, "comment": "Great fitting shirt. Holds shape well throughout the workday.", "date": "2026-08-01", "verified": true }
+    ],
+    "relatedProducts": ["prod-4", "prod-11"],
+    "createdAt": "2026-05-10T00:00:00Z"
+  },
+  {
+    "id": "prod-4",
+    "slug": "italian-pure-linen-resort-shirt",
+    "name": "Italian Pure Linen Resort Shirt",
+    "shortDescription": "Breathable 100% French/Italian flax linen casual shirt with camp collar.",
+    "description": "Stay effortlessly cool in warm weather. Crafted from lightweight 100% pure flax linen, this shirt features a stylish relaxed camp collar, natural mother-of-pearl buttons, and a airy silhouette ideal for tropical evenings and weekend getaways.",
+    "category": "Shirts",
+    "categorySlug": "shirts",
+    "images": [
+      { "id": "img-4-1", "url": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=1200&q=95&auto=format&fit=crop", "alt": "Linen Resort Shirt", "isPrimary": true },
+      { "id": "img-4-2", "url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=1200&q=95&auto=format&fit=crop", "alt": "Linen Shirt Close Up", "isPrimary": false }
+    ],
+    "price": 2890,
+    "discountPrice": 2390,
+    "discountPercentage": 17,
+    "rating": 4.8,
+    "reviewCount": 156,
+    "inStock": true,
+    "stockCount": 60,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["shirt", "linen", "resort", "summer", "casual"],
+    "variants": [
+      { "id": "v-4-m", "name": "Size", "value": "M", "type": "size", "inStock": true },
+      { "id": "v-4-l", "name": "Size", "value": "L", "type": "size", "inStock": true },
+      { "id": "v-4-xl", "name": "Size", "value": "XL", "type": "size", "inStock": true },
+      { "id": "v-4-c1", "name": "Color", "value": "Sand Beige", "type": "color", "inStock": true },
+      { "id": "v-4-c2", "name": "Color", "value": "Olive Green", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "100% Pure Flax Linen" },
+      { "label": "Collar", "value": "Camp / Cuban Collar" },
+      { "label": "Fit", "value": "Relaxed Resort Fit" }
+    ],
+    "reviews": [
+      { "id": "r-4-1", "author": "Fahim Shahriar", "rating": 5, "comment": "Pure linen feel is unmatched! Perfect for hot summer days.", "date": "2026-08-12", "verified": true }
+    ],
+    "relatedProducts": ["prod-3", "prod-7"],
+    "createdAt": "2026-07-01T00:00:00Z"
+  },
+  {
+    "id": "prod-5",
+    "slug": "japanese-selvedge-slim-tapered-jeans",
+    "name": "Japanese Selvedge Slim Tapered Jeans",
+    "shortDescription": "14.5 oz raw selvedge indigo denim with red ticker edge and custom brass hardware.",
+    "description": "Built to age gracefully. Crafted from premium 14.5 oz Japanese shuttle-loom selvedge denim. Designed with a medium rise, comfortable seat, and slim tapered leg from knee to hem. Features genuine leather patch, red selvedge ID, and reinforced rivet points.",
+    "category": "Jeans",
+    "categorySlug": "jeans",
+    "images": [
+      { "id": "img-5-1", "url": "https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=1200&q=95&auto=format&fit=crop", "alt": "Japanese Selvedge Jeans", "isPrimary": true },
+      { "id": "img-5-2", "url": "https://images.unsplash.com/photo-1542272604-780c36856842?w=1200&q=95&auto=format&fit=crop", "alt": "Jeans Back Pocket Detail", "isPrimary": false }
+    ],
+    "price": 3990,
+    "discountPrice": 3290,
+    "discountPercentage": 17,
+    "rating": 4.9,
+    "reviewCount": 264,
+    "inStock": true,
+    "stockCount": 75,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["jeans", "denim", "selvedge", "slim fit", "raw denim"],
+    "variants": [
+      { "id": "v-5-30", "name": "Size", "value": "30/32", "type": "size", "inStock": true },
+      { "id": "v-5-32", "name": "Size", "value": "32/32", "type": "size", "inStock": true },
+      { "id": "v-5-34", "name": "Size", "value": "34/32", "type": "size", "inStock": true },
+      { "id": "v-5-36", "name": "Size", "value": "36/32", "type": "size", "inStock": true },
+      { "id": "v-5-c1", "name": "Color", "value": "Raw Indigo", "type": "color", "inStock": true },
+      { "id": "v-5-c2", "name": "Color", "value": "Washed Midnight", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Denim Weight", "value": "14.5 oz Heavy Duty Selvedge" },
+      { "label": "Cut", "value": "Slim Tapered Leg" },
+      { "label": "Hardware", "value": "Solid Antiqued Brass Rivets" }
+    ],
+    "reviews": [
+      { "id": "r-5-1", "author": "Nafis Iqbal", "rating": 5, "comment": "Top tier denim quality. The fades after 3 months look incredible.", "date": "2026-07-19", "verified": true }
+    ],
+    "relatedProducts": ["prod-6", "prod-1"],
+    "createdAt": "2026-04-20T00:00:00Z"
+  },
+  {
+    "id": "prod-6",
+    "slug": "vintage-wash-relaxed-straight-jeans",
+    "name": "Vintage Wash Relaxed Straight Jeans",
+    "shortDescription": "90s inspired 100% cotton relaxed fit denim in stone washed indigo.",
+    "description": "Timeless 90s aesthetic combined with modern comfort. These relaxed straight-leg jeans are cut from 12 oz 100% cotton ring-spun denim and treated with a vintage stone wash for an authentic lived-in fade.",
+    "category": "Jeans",
+    "categorySlug": "jeans",
+    "images": [
+      { "id": "img-6-1", "url": "https://images.unsplash.com/photo-1542272604-780c36856842?w=1200&q=95&auto=format&fit=crop", "alt": "Relaxed Straight Jeans", "isPrimary": true },
+      { "id": "img-6-2", "url": "https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=1200&q=95&auto=format&fit=crop", "alt": "Vintage Denim Leg View", "isPrimary": false }
+    ],
+    "price": 2990,
+    "discountPrice": 2490,
+    "discountPercentage": 16,
+    "rating": 4.7,
+    "reviewCount": 118,
+    "inStock": true,
+    "stockCount": 80,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["jeans", "denim", "vintage", "relaxed fit", "straight leg"],
+    "variants": [
+      { "id": "v-6-30", "name": "Size", "value": "30", "type": "size", "inStock": true },
+      { "id": "v-6-32", "name": "Size", "value": "32", "type": "size", "inStock": true },
+      { "id": "v-6-34", "name": "Size", "value": "34", "type": "size", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "100% Ring-Spun Cotton Denim" },
+      { "label": "Fit", "value": "Relaxed Straight Fit" },
+      { "label": "Wash", "value": "Artisanal Stone Wash" }
+    ],
+    "reviews": [
+      { "id": "r-6-1", "author": "Imtiaz Hassan", "rating": 5, "comment": "Great vintage wash and roomier fit around thighs.", "date": "2026-08-05", "verified": true }
+    ],
+    "relatedProducts": ["prod-5", "prod-7"],
+    "createdAt": "2026-07-10T00:00:00Z"
+  },
+  {
+    "id": "prod-7",
+    "slug": "tailored-stretch-cotton-chino-pants",
+    "name": "Tailored Stretch Cotton Chino Pants",
+    "shortDescription": "Versatile 4-way stretch twill chino pants with flat front design.",
+    "description": "The ultimate everyday pant. Crafted from premium 280 GSM cotton twill infused with 3% elastane for unrestricted motion. Features a sleek flat-front waist, slanted front side pockets, rear welt buttoned pockets, and a clean tapered silhouette.",
+    "category": "Pants",
+    "categorySlug": "pants",
+    "images": [
+      { "id": "img-7-1", "url": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=1200&q=95&auto=format&fit=crop", "alt": "Tailored Stretch Chino Pants - Khaki", "isPrimary": true },
+      { "id": "img-7-2", "url": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=1200&q=95&auto=format&fit=crop", "alt": "Chinos Fit Side Profile", "isPrimary": false }
+    ],
+    "price": 2790,
+    "discountPrice": 2290,
+    "discountPercentage": 18,
+    "rating": 4.9,
+    "reviewCount": 380,
+    "inStock": true,
+    "stockCount": 130,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["pants", "chinos", "stretch", "smart casual", "tailored"],
+    "variants": [
+      { "id": "v-7-30", "name": "Size", "value": "30", "type": "size", "inStock": true },
+      { "id": "v-7-32", "name": "Size", "value": "32", "type": "size", "inStock": true },
+      { "id": "v-7-34", "name": "Size", "value": "34", "type": "size", "inStock": true },
+      { "id": "v-7-36", "name": "Size", "value": "36", "type": "size", "inStock": true },
+      { "id": "v-7-c1", "name": "Color", "value": "Classic Khaki", "type": "color", "inStock": true },
+      { "id": "v-7-c2", "name": "Color", "value": "Midnight Navy", "type": "color", "inStock": true },
+      { "id": "v-7-c3", "name": "Color", "value": "Charcoal Slate", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Fabric", "value": "97% Cotton Twill, 3% Elastane" },
+      { "label": "Closure", "value": "Zip Fly with Horn Button" },
+      { "label": "Fit", "value": "Slim Tailored Taper" }
+    ],
+    "reviews": [
+      { "id": "r-7-1", "author": "Mahir Chowdhury", "rating": 5, "comment": "Incredible flex and fit! I own these in 3 colors now.", "date": "2026-08-11", "verified": true }
+    ],
+    "relatedProducts": ["prod-8", "prod-3"],
+    "createdAt": "2026-05-15T00:00:00Z"
+  },
+  {
+    "id": "prod-8",
+    "slug": "tactical-heavy-duty-cargo-pants",
+    "name": "Tactical Heavy-Duty Cargo Pants",
+    "shortDescription": "Ripstop cotton utility cargo pants with 6 pockets and adjustable cuffs.",
+    "description": "Functional streetwear meets rugged performance. Engineered from durable 300 GSM ripstop cotton canvas, equipped with dual pleated bellows cargo pockets, reinforced knee panels, and drawcord adjustable ankle cuffs for customizable styling.",
+    "category": "Pants",
+    "categorySlug": "pants",
+    "images": [
+      { "id": "img-8-1", "url": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=1200&q=95&auto=format&fit=crop", "alt": "Tactical Cargo Pants", "isPrimary": true },
+      { "id": "img-8-2", "url": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=1200&q=95&auto=format&fit=crop", "alt": "Cargo Pocket Detail", "isPrimary": false }
+    ],
+    "price": 3190,
+    "discountPrice": 2690,
+    "discountPercentage": 15,
+    "rating": 4.8,
+    "reviewCount": 142,
+    "inStock": true,
+    "stockCount": 90,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["pants", "cargo", "streetwear", "tactical", "utility"],
+    "variants": [
+      { "id": "v-8-30", "name": "Size", "value": "30", "type": "size", "inStock": true },
+      { "id": "v-8-32", "name": "Size", "value": "32", "type": "size", "inStock": true },
+      { "id": "v-8-34", "name": "Size", "value": "34", "type": "size", "inStock": true },
+      { "id": "v-8-c1", "name": "Color", "value": "Stealth Black", "type": "color", "inStock": true },
+      { "id": "v-8-c2", "name": "Color", "value": "Olive Green", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "100% Heavy Ripstop Cotton" },
+      { "label": "Pockets", "value": "6 Utility Pockets with Snap Flaps" }
+    ],
+    "reviews": [
+      { "id": "r-8-1", "author": "Sharfaraz Alam", "rating": 5, "comment": "Very sturdy material and cargo pockets are huge.", "date": "2026-08-08", "verified": true }
+    ],
+    "relatedProducts": ["prod-7", "prod-1"],
+    "createdAt": "2026-07-20T00:00:00Z"
+  },
+  {
+    "id": "prod-9",
+    "slug": "italian-wool-double-breasted-blazer",
+    "name": "Italian Wool Double-Breasted Blazer",
+    "shortDescription": "100% Super 120s Italian merino wool suit blazer with peak lapels.",
+    "description": "Commanding elegance for special occasions and executive style. Tailored from fine Italian Super 120s virgin wool. Features a structured double-breasted 6x2 button stance, sharp peak lapels, horn buttons, dual rear vents, and fully canvassed internal construction.",
+    "category": "Blazers",
+    "categorySlug": "blazers",
+    "images": [
+      { "id": "img-9-1", "url": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=95&auto=format&fit=crop", "alt": "Double-Breasted Wool Blazer", "isPrimary": true },
+      { "id": "img-9-2", "url": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=1200&q=95&auto=format&fit=crop", "alt": "Blazer Lapel Close Up", "isPrimary": false }
+    ],
+    "price": 8990,
+    "discountPrice": 7490,
+    "discountPercentage": 16,
+    "rating": 5.0,
+    "reviewCount": 94,
+    "inStock": true,
+    "stockCount": 40,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["blazer", "suit", "wool", "double-breasted", "formal", "luxury"],
+    "variants": [
+      { "id": "v-9-38", "name": "Size", "value": "38R", "type": "size", "inStock": true },
+      { "id": "v-9-40", "name": "Size", "value": "40R", "type": "size", "inStock": true },
+      { "id": "v-9-42", "name": "Size", "value": "42R", "type": "size", "inStock": true },
+      { "id": "v-9-44", "name": "Size", "value": "44R", "type": "size", "inStock": true },
+      { "id": "v-9-c1", "name": "Color", "value": "Midnight Navy", "type": "color", "inStock": true },
+      { "id": "v-9-c2", "name": "Color", "value": "Charcoal Black", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Fabric", "value": "100% Italian Super 120s Wool" },
+      { "label": "Construction", "value": "Half-Canvas Tailored Fit" },
+      { "label": "Lapels", "value": "Wide Peak Lapels" }
+    ],
+    "reviews": [
+      { "id": "r-9-1", "author": "Rayan Karim", "rating": 5, "comment": "Fits like a bespoke tailor made suit. Peak lapels look so authoritative!", "date": "2026-08-02", "verified": true }
+    ],
+    "relatedProducts": ["prod-10", "prod-13"],
+    "createdAt": "2026-06-25T00:00:00Z"
+  },
+  {
+    "id": "prod-10",
+    "slug": "textured-houndstooth-casual-blazer",
+    "name": "Textured Houndstooth Casual Blazer",
+    "shortDescription": "Unstructured wool-cotton blend single-breasted blazer with patch pockets.",
+    "description": "Relaxed sophistication for modern smart-casual styling. An unstructured single-breasted blazer cut from a breathable wool-cotton blend with a subtle micro houndstooth weave. Soft unpadded shoulders provide a comfortable natural silhouette.",
+    "category": "Blazers",
+    "categorySlug": "blazers",
+    "images": [
+      { "id": "img-10-1", "url": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=1200&q=95&auto=format&fit=crop", "alt": "Textured Houndstooth Blazer", "isPrimary": true },
+      { "id": "img-10-2", "url": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=95&auto=format&fit=crop", "alt": "Blazer Front Detail", "isPrimary": false }
+    ],
+    "price": 6490,
+    "discountPrice": 5290,
+    "discountPercentage": 18,
+    "rating": 4.8,
+    "reviewCount": 86,
+    "inStock": true,
+    "stockCount": 45,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["blazer", "casual", "smart-casual", "houndstooth", "unstructured"],
+    "variants": [
+      { "id": "v-10-38", "name": "Size", "value": "38R", "type": "size", "inStock": true },
+      { "id": "v-10-40", "name": "Size", "value": "40R", "type": "size", "inStock": true },
+      { "id": "v-10-42", "name": "Size", "value": "42R", "type": "size", "inStock": true },
+      { "id": "v-10-c1", "name": "Color", "value": "Espresso Houndstooth", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "60% Wool, 40% Organic Cotton" },
+      { "label": "Shoulders", "value": "Soft Unpadded Italian Shoulder" }
+    ],
+    "reviews": [
+      { "id": "r-10-1", "author": "Asif Nawaz", "rating": 5, "comment": "Super versatile. Pairs well with denim and chinos alike.", "date": "2026-07-29", "verified": true }
+    ],
+    "relatedProducts": ["prod-9", "prod-3"],
+    "createdAt": "2026-07-05T00:00:00Z"
+  },
+  {
+    "id": "prod-11",
+    "slug": "genuine-nappa-leather-biker-jacket",
+    "name": "Genuine Nappa Leather Biker Jacket",
+    "shortDescription": "100% lambskin nappa leather motorcycle jacket with asymmetrical zip and brass hardware.",
+    "description": "Iconic rebellion crafted with uncompromising luxury. Made from buttery-soft 100% full-grain lambskin nappa leather. Built with classic asymmetrical front zipper, notch lapels with heavy snap studs, zipped cuffs, and quilted satin lining.",
+    "category": "Jackets",
+    "categorySlug": "jackets",
+    "images": [
+      { "id": "img-11-1", "url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=95&auto=format&fit=crop", "alt": "Leather Biker Jacket", "isPrimary": true },
+      { "id": "img-11-2", "url": "https://images.unsplash.com/photo-1548883354-7622d03aca27?w=1200&q=95&auto=format&fit=crop", "alt": "Leather Jacket Zipper Detail", "isPrimary": false }
+    ],
+    "price": 12990,
+    "discountPrice": 9990,
+    "discountPercentage": 23,
+    "rating": 5.0,
+    "reviewCount": 210,
+    "inStock": true,
+    "stockCount": 35,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["jacket", "leather", "biker", "outerwear", "lambskin"],
+    "variants": [
+      { "id": "v-11-s", "name": "Size", "value": "S", "type": "size", "inStock": true },
+      { "id": "v-11-m", "name": "Size", "value": "M", "type": "size", "inStock": true },
+      { "id": "v-11-l", "name": "Size", "value": "L", "type": "size", "inStock": true },
+      { "id": "v-11-xl", "name": "Size", "value": "XL", "type": "size", "inStock": true },
+      { "id": "v-11-c1", "name": "Color", "value": "Jet Black", "type": "color", "inStock": true },
+      { "id": "v-11-c2", "name": "Color", "value": "Vintage Cognac", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Shell", "value": "100% Full-Grain Lambskin Nappa" },
+      { "label": "Lining", "value": "100% Quilted Polyester Satin" },
+      { "label": "Zippers", "value": "Heavy-Duty YKK Metallic Zips" }
+    ],
+    "reviews": [
+      { "id": "r-11-1", "author": "Samiur Rahman", "rating": 5, "comment": "Smells like real luxury leather and fits like a glove!", "date": "2026-08-14", "verified": true }
+    ],
+    "relatedProducts": ["prod-12", "prod-5"],
+    "createdAt": "2026-06-01T00:00:00Z"
+  },
+  {
+    "id": "prod-12",
+    "slug": "suede-sherpa-lined-trucker-jacket",
+    "name": "Suede Sherpa-Lined Trucker Jacket",
+    "shortDescription": "Heavyweight suede leather jacket with plush warm sherpa collar and lining.",
+    "description": "The ultimate autumn/winter layering piece. Crafted from thick genuine suede leather with a ultra-warm faux sherpa shearling lining. Features dual chest button flap pockets, side welt pockets, and adjustable waist tabs.",
+    "category": "Jackets",
+    "categorySlug": "jackets",
+    "images": [
+      { "id": "img-12-1", "url": "https://images.unsplash.com/photo-1548883354-7622d03aca27?w=1200&q=95&auto=format&fit=crop", "alt": "Suede Sherpa Trucker Jacket", "isPrimary": true },
+      { "id": "img-12-2", "url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=95&auto=format&fit=crop", "alt": "Suede Collar Detail", "isPrimary": false }
+    ],
+    "price": 8490,
+    "discountPrice": 6990,
+    "discountPercentage": 17,
+    "rating": 4.9,
+    "reviewCount": 165,
+    "inStock": true,
+    "stockCount": 50,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["jacket", "suede", "trucker", "winter", "sherpa"],
+    "variants": [
+      { "id": "v-12-m", "name": "Size", "value": "M", "type": "size", "inStock": true },
+      { "id": "v-12-l", "name": "Size", "value": "L", "type": "size", "inStock": true },
+      { "id": "v-12-xl", "name": "Size", "value": "XL", "type": "size", "inStock": true },
+      { "id": "v-12-c1", "name": "Color", "value": "Camel Tan", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "Genuine Cow Suede Leather" },
+      { "label": "Lining", "value": "Plush Faux Shearling Sherpa" }
+    ],
+    "reviews": [
+      { "id": "r-12-1", "author": "Kazi Fahad", "rating": 5, "comment": "Warm, rugged, and looks fantastic with dark jeans.", "date": "2026-08-03", "verified": true }
+    ],
+    "relatedProducts": ["prod-11", "prod-6"],
+    "createdAt": "2026-07-15T00:00:00Z"
+  },
+  {
+    "id": "prod-13",
+    "slug": "pleated-wool-tailored-trousers",
+    "name": "Pleated Italian Wool Tailored Trousers",
+    "shortDescription": "Super 120s virgin wool trousers with single front pleat and side waist adjusters.",
+    "description": "Bespoke elegance engineered for the modern gentleman. Cut from fine Italian Super 120s virgin wool with a single forward pleat, extended tab waistband, side buckle adjusters, turn-up cuffs, and silk-lined knee guards.",
+    "category": "Trousers",
+    "categorySlug": "trousers",
+    "images": [
+      { "id": "img-13-1", "url": "https://images.unsplash.com/photo-1604176354204-9268737828e4?w=1200&q=95&auto=format&fit=crop", "alt": "Pleated Wool Trousers", "isPrimary": true },
+      { "id": "img-13-2", "url": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=1200&q=95&auto=format&fit=crop", "alt": "Trousers Waist Adjuster Detail", "isPrimary": false }
+    ],
+    "price": 3890,
+    "discountPrice": 3190,
+    "discountPercentage": 18,
+    "rating": 4.9,
+    "reviewCount": 178,
+    "inStock": true,
+    "stockCount": 85,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOnSale": true,
+    "isBestSeller": true,
+    "tags": ["trousers", "pleated", "wool", "formal", "tailored"],
+    "variants": [
+      { "id": "v-13-30", "name": "Size", "value": "30", "type": "size", "inStock": true },
+      { "id": "v-13-32", "name": "Size", "value": "32", "type": "size", "inStock": true },
+      { "id": "v-13-34", "name": "Size", "value": "34", "type": "size", "inStock": true },
+      { "id": "v-13-36", "name": "Size", "value": "36", "type": "size", "inStock": true },
+      { "id": "v-13-c1", "name": "Color", "value": "Charcoal Slate", "type": "color", "inStock": true },
+      { "id": "v-13-c2", "name": "Color", "value": "Midnight Navy", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "100% Super 120s Virgin Wool" },
+      { "label": "Details", "value": "Single Pleat, Brass Side Adjusters" }
+    ],
+    "reviews": [
+      { "id": "r-13-1", "author": "Salman Faruq", "rating": 5, "comment": "Side adjusters are brilliant! No belt needed, super clean drape.", "date": "2026-08-09", "verified": true }
+    ],
+    "relatedProducts": ["prod-9", "prod-14"],
+    "createdAt": "2026-06-18T00:00:00Z"
+  },
+  {
+    "id": "prod-14",
+    "slug": "slim-tapered-formal-dress-trousers",
+    "name": "Slim Tapered Formal Dress Trousers",
+    "shortDescription": "Wrinkle-resistant wool blend flat-front formal dress trousers.",
+    "description": "Sharply pressed flat-front dress trousers tailored for work and formal wear. Made from a durable wrinkle-resistant wool blend with internal shirt-gripper waistband to keep you looking pristine all day.",
+    "category": "Trousers",
+    "categorySlug": "trousers",
+    "images": [
+      { "id": "img-14-1", "url": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=1200&q=95&auto=format&fit=crop", "alt": "Formal Dress Trousers", "isPrimary": true },
+      { "id": "img-14-2", "url": "https://images.unsplash.com/photo-1604176354204-9268737828e4?w=1200&q=95&auto=format&fit=crop", "alt": "Dress Trousers Hem View", "isPrimary": false }
+    ],
+    "price": 3290,
+    "discountPrice": 2690,
+    "discountPercentage": 18,
+    "rating": 4.8,
+    "reviewCount": 132,
+    "inStock": true,
+    "stockCount": 95,
+    "isFeatured": false,
+    "isNewArrival": false,
+    "isOnSale": true,
+    "isBestSeller": false,
+    "tags": ["trousers", "formal", "dress pants", "office", "slim fit"],
+    "variants": [
+      { "id": "v-14-30", "name": "Size", "value": "30", "type": "size", "inStock": true },
+      { "id": "v-14-32", "name": "Size", "value": "32", "type": "size", "inStock": true },
+      { "id": "v-14-34", "name": "Size", "value": "34", "type": "size", "inStock": true },
+      { "id": "v-14-c1", "name": "Color", "value": "Onyx Black", "type": "color", "inStock": true },
+      { "id": "v-14-c2", "name": "Color", "value": "Medium Grey", "type": "color", "inStock": true }
+    ],
+    "specifications": [
+      { "label": "Material", "value": "70% Wool, 28% Polyester, 2% Elastane" },
+      { "label": "Feature", "value": "Rubberized Internal Waistband Gripper" }
+    ],
+    "reviews": [
+      { "id": "r-14-1", "author": "Arif Mahmud", "rating": 5, "comment": "Holds crease very well. Excellent office pants.", "date": "2026-07-31", "verified": true }
+    ],
+    "relatedProducts": ["prod-13", "prod-3"],
+    "createdAt": "2026-07-02T00:00:00Z"
+  }
+]

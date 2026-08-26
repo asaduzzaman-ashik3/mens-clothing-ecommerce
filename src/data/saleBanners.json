@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sale-banner-1",
+    "image": "/images/discount-banner/discount-banner.png?v=2",
+    "alt": "Special Flat Sale — Up to 25% Off on Selected Men's Wear & Outerwear",
+    "link": "/products?sale=true",
+    "isActive": true,
+    "order": 1
+  }
+]

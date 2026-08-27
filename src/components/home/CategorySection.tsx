@@ -41,6 +41,8 @@ export default function CategorySection({ categories }: CategorySectionProps) {
                       alt={category.name}
                       fill
                       quality={90}
+                      loading="lazy"
+                      unoptimized={category.image.startsWith('http')}
                       sizes="(max-width: 640px) 33vw, (max-width: 1024px) 25vw, 180px"
                       className="shop-category-img"
                     />
@@ -65,26 +67,20 @@ export default function CategorySection({ categories }: CategorySectionProps) {
         .category-grid {
           display: grid;
           grid-template-columns: repeat(3, 1fr);
-          gap: 8px;
-        }
-
-        @media (min-width: 480px) {
-          .category-grid {
-            gap: 12px;
-          }
+          gap: 10px;
         }
 
         @media (min-width: 640px) {
           .category-grid {
-            grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
           }
         }
 
         @media (min-width: 1024px) {
           .category-grid {
-            grid-template-columns: repeat(7, 1fr);
-            gap: 18px;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 16px;
           }
         }
 
@@ -94,7 +90,7 @@ export default function CategorySection({ categories }: CategorySectionProps) {
           border-radius: var(--radius-md);
           overflow: hidden;
           box-shadow: var(--shadow-sm);
-          transition: border-color 0.3s ease, box-shadow 0.3s ease;
+          transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
           height: 100%;
           display: flex;
           flex-direction: column;
@@ -102,28 +98,36 @@ export default function CategorySection({ categories }: CategorySectionProps) {
 
         .shop-category-card:hover {
           box-shadow: var(--shadow-md);
-          border-color: var(--color-accent);
+          border-color: var(--color-primary);
+          transform: translateY(-2px);
         }
 
         .shop-category-img-box {
           position: relative;
-          aspect-ratio: 4 / 5;
+          aspect-ratio: 1 / 1;
           width: 100%;
-          background: var(--color-bg-secondary);
+          background: #F4F1EA;
           overflow: hidden;
+          padding: 8px;
+        }
+
+        @media (min-width: 640px) {
+          .shop-category-img-box {
+            padding: 12px;
+          }
         }
 
         .shop-category-img {
-          object-fit: cover;
+          object-fit: contain !important;
           transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .shop-category-card:hover .shop-category-img {
-          transform: scale(1.08);
+          transform: scale(1.06);
         }
 
         .shop-category-info {
-          padding: 8px 4px 10px;
+          padding: 10px 6px 12px;
           text-align: center;
           background: var(--color-surface);
           display: flex;
@@ -136,13 +140,12 @@ export default function CategorySection({ categories }: CategorySectionProps) {
 
         @media (min-width: 640px) {
           .shop-category-info {
-            padding: 14px 10px 16px;
-            gap: 6px;
+            padding: 12px 8px 14px;
           }
         }
 
         .shop-category-name {
-          font-size: 12.5px;
+          font-size: 12px;
           font-weight: 700;
           letter-spacing: 0.03em;
           color: var(--color-text-primary);
@@ -158,35 +161,16 @@ export default function CategorySection({ categories }: CategorySectionProps) {
 
         @media (min-width: 480px) {
           .shop-category-name {
-            font-size: 13.5px;
+            font-size: 13px;
           }
         }
 
         @media (min-width: 640px) {
           .shop-category-name {
-            font-size: 15px;
-            letter-spacing: 0.05em;
+            font-size: 14px;
+            letter-spacing: 0.04em;
             white-space: normal;
           }
-        }
-
-        .shop-category-cta {
-          font-size: 10px;
-          font-weight: 600;
-          color: var(--color-accent);
-          display: inline-flex;
-          align-items: center;
-          transition: color 0.2s ease;
-        }
-
-        @media (min-width: 640px) {
-          .shop-category-cta {
-            font-size: 12px;
-          }
-        }
-
-        .shop-category-card:hover .shop-category-cta {
-          color: var(--color-primary);
         }
       `}</style>
     </section>

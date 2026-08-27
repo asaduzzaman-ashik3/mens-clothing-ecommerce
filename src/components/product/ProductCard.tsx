@@ -136,6 +136,7 @@ export default function ProductCard({ product }: ProductCardProps) {
               alt={primaryImage.alt}
               fill
               quality={95}
+              loading="lazy"
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 400px"
               style={{ objectFit: 'cover' }}
             />

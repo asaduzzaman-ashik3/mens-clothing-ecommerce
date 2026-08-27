@@ -257,7 +257,7 @@ export default function CheckoutPage() {
                     return (
                       <div key={item.id} style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
                         <div style={{ position: 'relative', width: '52px', height: '52px', flexShrink: 0, borderRadius: 'var(--radius-sm)', overflow: 'hidden', background: 'var(--color-bg-secondary)' }}>
-                          {img && <Image src={img.url} alt={img.alt} fill sizes="52px" style={{ objectFit: 'cover' }} />}
+                          {img && <Image src={img.url} alt={img.alt} fill sizes="52px" style={{ objectFit: 'cover' }} loading="lazy" />}
                           <span style={{ position: 'absolute', top: '-4px', right: '-4px', background: 'var(--color-primary)', color: 'white', fontSize: '10px', fontWeight: '800', width: '16px', height: '16px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                             {item.quantity}
                           </span>

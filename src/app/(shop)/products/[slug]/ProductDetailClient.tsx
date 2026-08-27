@@ -130,7 +130,8 @@ export default function ProductDetailClient({ product, relatedProducts }: Produc
                           src={img.url}
                           alt={img.alt || product.name}
                           fill
-                          priority
+                          priority={img === productImages[0]}
+                          loading={img === productImages[0] ? undefined : 'lazy'}
                           quality={95}
                           sizes="(max-width: 768px) 100vw, 800px"
                           style={{ objectFit: 'contain' }}
@@ -165,7 +166,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Produc
                     }}
                     className={`product-thumb-btn ${i === activeIndex ? 'active' : ''}`}
                   >
-                    <Image src={img.url} alt={img.alt || product.name} fill quality={90} sizes="120px" style={{ objectFit: 'contain' }} />
+                    <Image src={img.url} alt={img.alt || product.name} fill quality={90} sizes="120px" style={{ objectFit: 'contain' }} loading="lazy" />
                   </button>
                 ))}
               </div>

@@ -4,7 +4,7 @@
     "slug": "t-shirts",
     "name": "T-Shirts",
     "description": "Premium heavyweight cotton tees, oversized streetwear fits, and minimalist crewnecks",
-    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=95&auto=format&fit=crop",
+    "image": "https://i.ibb.co.com/RkdJ6JfZ/t-shirt.webp",
     "productCount": 8,
     "isFeatured": true
   },
@@ -13,17 +13,8 @@
     "slug": "shirts",
     "name": "Shirts",
     "description": "Crisp Oxford button-downs, breathable linen shirts, and modern tailored casual wear",
-    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=1200&q=95&auto=format&fit=crop",
+    "image": "https://i.ibb.co.com/Z6Vcm3px/shirt.webp",
     "productCount": 10,
-    "isFeatured": true
-  },
-  {
-    "id": "cat-jeans",
-    "slug": "jeans",
-    "name": "Jeans",
-    "description": "Selvedge denim, slim taper fits, and vintage dark wash denim crafted for durability",
-    "image": "https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=1200&q=95&auto=format&fit=crop",
-    "productCount": 7,
     "isFeatured": true
   },
   {
@@ -31,7 +22,7 @@
     "slug": "pants",
     "name": "Pants",
     "description": "Tailored stretch chinos, rugged cargo trousers, and utility flex pants",
-    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=1200&q=95&auto=format&fit=crop",
+    "image": "https://i.ibb.co.com/nqTwzMSm/pant.webp",
     "productCount": 6,
     "isFeatured": true
   },
@@ -40,7 +31,7 @@
     "slug": "blazers",
     "name": "Blazers",
     "description": "Sharp double-breasted suit jackets, Italian wool blazers, and velvet tuxedo coats",
-    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=95&auto=format&fit=crop",
+    "image": "https://i.ibb.co.com/h1TTm6K9/blezor.webp",
     "productCount": 6,
     "isFeatured": true
   },
@@ -49,7 +40,7 @@
     "slug": "jackets",
     "name": "Jackets",
     "description": "Genuine leather biker jackets, suede truckers, thermal puffers, and bombers",
-    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=95&auto=format&fit=crop",
+    "image": "https://i.ibb.co.com/G4BzYN1H/jacket.webp",
     "productCount": 8,
     "isFeatured": true
   },
@@ -58,7 +49,7 @@
     "slug": "trousers",
     "name": "Trousers",
     "description": "Pleated dress trousers, modern cropped wool pants, and sharp formal suit bottoms",
-    "image": "https://images.unsplash.com/photo-1604176354204-9268737828e4?w=1200&q=95&auto=format&fit=crop",
+    "image": "https://i.ibb.co.com/DHKxCQHk/trouser.webp",
     "productCount": 7,
     "isFeatured": true
   }

@@ -53,7 +53,7 @@ export default function SaleProducts({ products, banners }: SaleProductsProps) {
                   unoptimized={banner.image.startsWith('/images/')}
                   sizes="(max-width: 768px) 100vw, (max-width: 1440px) 100vw, 1440px"
                   style={{ objectFit: 'cover' }}
-                  priority
+                  loading="lazy"
                 />
               </Link>
             </div>

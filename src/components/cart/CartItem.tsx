@@ -33,6 +33,7 @@ export default function CartItem({ item }: CartItemProps) {
               alt={primaryImage.alt}
               fill
               quality={90}
+              loading="lazy"
               sizes="96px"
               style={{ objectFit: 'cover' }}
             />
